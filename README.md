@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/tavangariz">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=21&amp;duration=3600&amp;pause=900&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=48&amp;lines=PhD+Researcher+in+Bioengineering;Space+Biomedicine+%26+Retinal+Physiology;Nanomedicine+%26+Nanoparticle-Mediated+Therapy;Finite-Element+Modelling+%26+ML+Surrogates;Biomaterials%2C+Bioprinting+%26+Biomedical+Imaging;Reproducible+Scientific+Computing" alt="Research identity" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=21&amp;duration=3600&amp;pause=900&amp;color=2F81F7&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=48&amp;lines=Bioengineer+and+Medical+Physicist;PhD+Candidate%2C+University+of+Bari;Space+Biomedicine+%26+Retinal+Physiology;Nanomedicine+%26+Nanoparticle-Mediated+Therapy;Finite-Element+Modelling+%26+ML+Surrogates;Biomaterials%2C+Bioprinting+%26+Biomedical+Imaging;Reproducible+Scientific+Computing" alt="Research identity" />
   </a>
 </p>
 
@@ -19,23 +19,19 @@
 
 ---
 
-Cells fail under stresses that are difficult to measure while they are happening: the shear a cell
-accumulates inside a printing needle, the oxidative load a tissue barrier carries under altered
-gravity, the radiation dose absorbed a few micrometres into a sample. I build physical
-and statistical models of those stresses, and I test the models against experiments I run myself.
-My doctoral work, funded by the Italian Space Agency, concerns the outer blood–retinal barrier
-under gravitational unloading and the identification of countermeasure targets for
-spaceflight-associated retinal alterations. Nanoparticles run through both halves of what I do: I
-came into the field through nanomedicine, characterising and modelling magneto-plasmonic agents for
-cancer theranostics, and I work now on particles as protective agents as much as therapeutic ones.
-I was a clinical medical physicist before the doctorate, which is where the requirement that a
-model answer to a measurement comes from.
+Bioengineer and medical physicist. I studied physics (B.Sc.) and medical physics (M.Sc.) and worked as a medical physicist in hospital radiotherapy. Now I do bioengineering research on how physical stimuli (radiation, heat, flow stress, ultrasound, gravitational unloading) damage living tissue and how to protect it, combining cell experiments with physical models.
+
+My PhD at the University of Bari Aldo Moro is part of an Italian Space Agency project on the eye in spaceflight. Its main study asks whether melanin-like polydopamine particles protect retinal cells under radiation and gravitational unloading.
+
+In parallel with the thesis I built a finite-element and machine-learning screen of bioprinting settings against cell damage, modelled ultrasound exposure of the eye during elastography, and reanalyse NASA single-cell data of the mouse eye after spaceflight.
+
+In Tehran I planned radiotherapy treatments and ran quality control of the linear accelerators at The Cancer Institute, and contributed to in vivo dosimetry of intraoperative radiotherapy in 100 patients. For my M.Sc. I modelled nanoparticle photothermal therapy of tumours, which became my first-author paper.
 
 ## Research Focus
 
 | Area | What I work on |
 |---|---|
-| **Space biomedicine** | Retinal barrier models under gravitational unloading; ground-based surrogates for spaceflight stressors |
+| **Space biomedicine** | Protection of retinal cells under radiation and gravitational unloading |
 | **Computational biomechanics** | Finite-element modelling of non-Newtonian flow and cell-scale mechanical dose |
 | **Nanomedicine and nanotheranostics** | Magneto-plasmonic and polymeric nanoparticles as therapeutic and imaging agents; predicting the dose they deliver |
 | **Biomaterials and bioprinting** | Process windows for extrusion bioprinting; micropatterned scaffolds for retinal cell culture |
@@ -45,9 +41,9 @@ model answer to a measurement comes from.
 
 ## Research Methods
 
-My doctoral projects are unpublished and their repositories are private, so the work is described
-here by method rather than by result. I am glad to discuss any of it, and to share code and data,
-on request.
+The code and data of my bioprinting study are public in
+[l8-myoblast-bioprinting-fem](https://github.com/tavangariz/l8-myoblast-bioprinting-fem). The rest of my
+doctoral work is described here by method. I am glad to discuss any of it.
 
 ### Physics-based modelling of the stresses cells actually experience
 
@@ -143,32 +139,37 @@ These are the practices my project repositories are built around.
 
 ## Publications
 
-Author lists as published; my name in bold.
+Author lists as published or accepted; my name in bold.
 
-1. **Tavangari, Z.**, Asadi, M., Irajirad, R., Sarikhani, A., Alamzadeh, Z., Ghaznavi, H., Khoei, S.
+1. **Tavangari, Z.**, Maghami, A., Papangelo, A., Genchi, G. G. *Computational screening of nozzle diameter and applied pressure for extrusion bioprinting of L8 skeletal myoblasts in alginate hydrogel.*
+   Biomedical Materials Science, accepted for publication, 2026.
+   [Preprint (earlier version)](https://doi.org/10.64898/2026.10.19.760174) ·
+   [Code and data](https://doi.org/10.5281/zenodo.23469526)
+
+2. **Tavangari, Z.**, Asadi, M., Irajirad, R., Sarikhani, A., Alamzadeh, Z., Ghaznavi, H., Khoei, S.
    *3D modeling of in vivo MRI-guided nano-photothermal therapy mediated by magneto-plasmonic
    nanohybrids.* BioMedical Engineering OnLine, 2023.
    [10.1186/s12938-023-01131-w](https://doi.org/10.1186/s12938-023-01131-w)
 
-2. Shirvalilou, S., **Tavangari, Z.**, Parsaei, M. H., Sargazi, S., Sheervalilou, R., Shirvaliloo, M.,
+3. Shirvalilou, S., **Tavangari, Z.**, Parsaei, M. H., Sargazi, S., Sheervalilou, R., Shirvaliloo, M.,
    Ghaznavi, H., Khoei, S. *The future opportunities and remaining challenges in the application of
    nanoparticle-mediated hyperthermia combined with chemo-radiotherapy in cancer.*
    WIREs Nanomedicine and Nanobiotechnology, 2023.
    [10.1002/wnan.1922](https://doi.org/10.1002/wnan.1922)
 
-3. Adel, M., Keyhanvar, P., Zahmatkeshan, M., **Tavangari, Z.**, Keyhanvar, N. *A comparative
+4. Adel, M., Keyhanvar, P., Zahmatkeshan, M., **Tavangari, Z.**, Keyhanvar, N. *A comparative
    simulation study of piezoelectric properties in zigzag and armchair boron nitride nanotubes: by
    discovering a pioneering protocol.*
    Journal of Mathematical Chemistry, 2024.
    [10.1007/s10910-024-01635-3](https://doi.org/10.1007/s10910-024-01635-3)
 
-4. Alipanah-poor, K., Sheervalilou, R., Irajirad, R., Sarikhani, A., **Tavangari, Z.**, Alamzadeh, Z.,
+5. Alipanah-poor, K., Sheervalilou, R., Irajirad, R., Sarikhani, A., **Tavangari, Z.**, Alamzadeh, Z.,
    Ghaznavi, H., Khoei, S. *Physico-chemical and MR relaxometry study of bovine serum albumin-coated
    magneto-plasmonic nanoparticles designed for potential use in cancer nanotheranostics.*
    Magnetic Resonance Imaging, 2023.
    [10.1016/j.mri.2023.06.013](https://doi.org/10.1016/j.mri.2023.06.013)
 
-5. Adel, M., Keyhanvar, P., Zare, I., **Tavangari, Z.**, Akbarzadeh, A., Zahmatkeshan, M.
+6. Adel, M., Keyhanvar, P., Zare, I., **Tavangari, Z.**, Akbarzadeh, A., Zahmatkeshan, M.
    *Nanodiamonds for tissue engineering and regeneration.* Journal of Drug Delivery Science and
    Technology, 2023.
    [10.1016/j.jddst.2023.105130](https://doi.org/10.1016/j.jddst.2023.105130)
