@@ -182,7 +182,7 @@ Complete list: [ORCID](https://orcid.org/0000-0002-7361-9109) · [Google Scholar
 |---|---|---|
 | Preserving Myoblast Viability in Extrusion Bioprinting: FEM-Driven ML Surrogate | ESB35, Antwerp, September 2026 | Oral |
 | Polydopamine NPs Attenuate Oxidative DNA Damage in a Biomimetic Retinal Model under Simulated Spaceflight Conditions | COSPAR 2026, Florence, August 2026 | Oral |
-| Optimized 2PP Strategies for Large, High-Density Micropatterned Scaffolds for Retinal Cell Culture | EMMC20, Florence, May 2026 | Poster |
+| Optimized 2PP Strategies for Large, High-Density Micropatterned Scaffolds for Retinal Cell Culture | EMMC20, Florence, May 2026 | Oral, co-author (presented by N. Forghani) |
 
 ## Contact
 
